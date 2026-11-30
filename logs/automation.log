@@ -1,0 +1,52 @@
+21:52:28.517 [main] INFO  api.test.UserTest - ***Creating user***
+21:52:30.725 [main] INFO  api.test.UserTest - ***User is created***
+21:52:30.756 [main] INFO  api.test.UserTest - ***Reading user Info***
+21:52:31.001 [main] INFO  api.test.UserTest - ***User info is displayed***
+21:52:31.017 [main] INFO  api.test.UserTest - ***Updating user Info***
+21:52:31.242 [main] INFO  api.test.UserTest - ***User is Updated***
+21:52:31.494 [main] INFO  api.test.UserTest - ***Deleting user***
+21:52:31.740 [main] INFO  api.test.UserTest - ***User is Deleted***
+21:54:05.950 [main] INFO  api.test.UserTest - ***Creating user***
+21:54:08.419 [main] INFO  api.test.UserTest - ***User is created***
+21:54:08.461 [main] INFO  api.test.UserTest - ***Reading user Info***
+21:54:08.681 [main] INFO  api.test.UserTest - ***User info is displayed***
+21:54:08.695 [main] INFO  api.test.UserTest - ***Updating user Info***
+21:54:08.920 [main] INFO  api.test.UserTest - ***User is Updated***
+21:54:09.132 [main] INFO  api.test.UserTest - ***Deleting user***
+21:54:09.354 [main] INFO  api.test.UserTest - ***User is Deleted***
+21:55:41.327 [main] INFO  api.test.UserTest - ***Creating user***
+21:55:43.743 [main] INFO  api.test.UserTest - ***User is created***
+21:55:43.773 [main] INFO  api.test.UserTest - ***Reading user Info***
+21:55:44.031 [main] INFO  api.test.UserTest - ***User info is displayed***
+21:55:44.047 [main] INFO  api.test.UserTest - ***Updating user Info***
+21:55:44.274 [main] INFO  api.test.UserTest - ***User is Updated***
+21:55:44.498 [main] INFO  api.test.UserTest - ***Deleting user***
+21:55:44.702 [main] INFO  api.test.UserTest - ***User is Deleted***
+21:59:15.267 [main] DEBUG api.test.UserTest - debugging...
+21:59:15.312 [main] INFO  api.test.UserTest - ***Creating user***
+21:59:17.765 [main] INFO  api.test.UserTest - ***User is created***
+21:59:17.800 [main] INFO  api.test.UserTest - ***Reading user Info***
+21:59:18.045 [main] INFO  api.test.UserTest - ***User info is displayed***
+21:59:18.061 [main] INFO  api.test.UserTest - ***Updating user Info***
+21:59:18.296 [main] INFO  api.test.UserTest - ***User is Updated***
+21:59:18.556 [main] INFO  api.test.UserTest - ***Deleting user***
+21:59:18.772 [main] INFO  api.test.UserTest - ***User is Deleted***
+22:50:29.668 [main] INFO  api.test.UserTest2 - ***Creating user***
+22:51:33.611 [main] INFO  api.test.UserTest2 - ***Creating user***
+22:53:53.844 [main] INFO  api.test.UserTest2 - ***Creating user***
+23:07:05.640 [main] INFO  api.test.UserTest2 - ***Creating user***
+23:07:07.666 [main] INFO  api.test.UserTest2 - ***User is created***
+23:07:07.697 [main] INFO  api.test.UserTest2 - ***Reading user Info***
+23:07:07.914 [main] INFO  api.test.UserTest2 - ***User info is displayed***
+23:07:07.928 [main] INFO  api.test.UserTest2 - ***Updating user Info***
+23:07:08.161 [main] INFO  api.test.UserTest2 - ***User is Updated***
+23:07:08.386 [main] INFO  api.test.UserTest2 - ***Deleting user***
+23:07:08.563 [main] INFO  api.test.UserTest2 - ***User is Deleted***
+11:40:48.790 [main] INFO  api.test.UserTest2 - ***Creating user***
+11:40:50.228 [main] INFO  api.test.UserTest2 - ***User is created***
+11:40:50.246 [main] INFO  api.test.UserTest2 - ***Reading user Info***
+11:40:50.442 [main] INFO  api.test.UserTest2 - ***User info is displayed***
+11:40:50.448 [main] INFO  api.test.UserTest2 - ***Updating user Info***
+11:40:50.638 [main] INFO  api.test.UserTest2 - ***User is Updated***
+11:40:50.824 [main] INFO  api.test.UserTest2 - ***Deleting user***
+11:40:50.994 [main] INFO  api.test.UserTest2 - ***User is Deleted***
